@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NOEMA — Art Beyond Form</title>
+<meta name="description" content="NOEMA 数字艺术馆，探索数字意识、抽象艺术与未来美学。Digital sculpture, spatial art and experimental photography.">
+<meta name="theme-color" content="#040405">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath fill='%23121315' d='M0 0h60v60H0z'/%3E%3Ctext x='9' y='48' fill='ivory' font-family='serif' font-size='53'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="font" href="fonts/sans.woff" crossorigin>
+<link rel="preload" as="font" href="fonts/italic.woff" crossorigin>
+<link rel="preload" as="image" href="images/form.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="gallery.js"></script>
+<script defer src="matter.js"></script>
+<script defer src="orbit.js"></script>
+<script defer src="exhibit.js"></script>
+</head>
+<body>
+<a class="skip" href="#collection" data-en="Skip to works">跳到作品</a>
+<header>
+<a href="./" class="brand" aria-label="NOEMA"><svg aria-hidden="true" viewBox="0 0 56 56" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.3"><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(0 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(22 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(44 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(66 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(88 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(110 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(132 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(154 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(176 28 28)"/></svg>NOEMA</a>
+<nav id="primary">
+<a href="#collection" data-en="Works">作品</a>
+<a href="#void" data-en="The Void">虚空</a>
+<a href="#exhibition" data-en="Exhibition">展览</a>
+<a href="#about" data-en="About">关于</a>
+<a href="#contact" data-en="Contact">联系</a>
+</nav>
+<div class="tools">
+<button id="sound" aria-pressed="false" aria-label="环境音">
+<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="soundText">SOUND OFF</span>
+</button>
+<button id="language" aria-label="Switch to English"><span>中</span><b>/</b><span>EN</span></button>
+<button id="menu" aria-label="菜单" aria-expanded="false" aria-controls="primary"><i></i><i></i></button>
+</div>
+</header>
+<main>
+<div id="home" class="journey">
+<div id="collection"></div>
+<div id="manifesto"></div>
+<section class="hero" aria-label="NOEMA">
+<div class="haze" aria-hidden="true"></div>
+<div id="cast" class="sculpture" aria-hidden="true"><canvas></canvas></div>
+<div id="air" aria-hidden="true"></div>
+<h1 aria-label="ART BEYOND FORM"><span>ART <br>BEYOND</span><span><em>FORM</em></span></h1>
+<div class="intro">
+<p data-en="A virtual gallery of digital art.">数字艺术与未来美学展馆</p>
+<a class="cta" href="#collection" aria-label="探索作品 · Explore the collection">
+<svg viewBox="0 0 18 18" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M0 0h7.6v7.6H0zm10.4 0H18v7.6h-7.6zM0 10.4h7.6V18H0zm10.4 0H18V18h-7.6z"/></svg>
+<span data-en="Explore the collection">探索作品</span></a>
+</div>
+<div class="base">
+<a class="scroll micro" href="#collection"><span></span>Scroll to explore</a>
+<div class="controls">
+<button id="motion" class="round" aria-label="暂停动画"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" stroke-width="3.4" d="M8.5 5v14m7-14v14"/><path class="play" fill="currentColor" d="M7 5v14l11-7z"/></svg></button>
+<button id="expand" class="round" aria-label="沉浸模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="in" d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><path class="out" d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg></button>
+</div>
+</div>
+<div class="wall" inert>
+<div class="index-title"><h2>Art <em>Index</em></h2><span class="micro" data-en="15 AI studies · Sample collection">15 件 AI 概念作品 · 示例展藏</span></div>
+<div id="index-grid"></div>
+<div class="index-tail"><a href="#home" data-en="Back to orbit">返回环形展厅</a><a href="#selection" data-en="Selected works">精选作品</a></div>
+</div>
+<section id="idea" aria-labelledby="idea-name" inert>
+<div class="micro" id="idea-name" data-en="Manifesto">艺术宣言</div>
+<blockquote>Between light<br>and matter,<br><em>we imagine.</em></blockquote>
+<p class="bodytext" data-en="NOEMA is a virtual gallery. A metal surface holds a reflection. A face dissolves in glass. What stays with you when the light moves on?">这里是 NOEMA，一座虚拟艺术馆。<br>当光从金属表面和玻璃背后的面孔上移开，你还记得什么？</p>
+</section>
+</section>
+</div>
+
+<section id="selection" aria-labelledby="select-heading" aria-roledescription="carousel">
+<div class="section-title reveal">
+<h2 id="select-heading">Selected <em>Works</em></h2>
+<p class="micro" data-en="Selected AI studies · 2026">精选作品 · AI 概念创作 · 2026</p>
+</div>
+<div class="showcase">
+<div id="works"></div>
+<div class="switcher">
+<button class="round prev" aria-label="上一幅" aria-controls="works"></button>
+<button class="caption" aria-live="polite" aria-atomic="true">
+<strong></strong><span class="metadata"></span><span class="bodytext"></span>
+</button>
+<button class="round next" aria-label="下一幅" aria-controls="works"></button>
+</div>
+</div>
+</section>
+
+<section id="void" aria-label="The Digital Void">
+<div class="chamber">
+<div class="sculpture" id="mirror" aria-hidden="true"><canvas></canvas></div>
+<div class="void-copy reveal">
+<p class="micro" data-en="Interactive sculpture">交互雕塑</p>
+<h2>The Digital<br><em>Void</em></h2>
+<p class="bodytext" data-en="Move through the folds. A sliver of light turns into a horizon.">穿过银色曲面，一丝反光逐渐展开成地平线。</p>
+<button class="line-link" id="freeze" aria-pressed="false">静止雕塑</button>
+</div>
+</div>
+</section>
+
+<section id="philosophy" class="thought">
+<button id="look" aria-label="观看残像"><img src="images/echo.webp" alt="Afterimage" loading="lazy"><span data-en="View Afterimage">观看《残像》</span></button>
+<div class="reveal">
+<p class="micro" data-en="Philosophy">艺术理念</p>
+<h2>After the<br><em>image.</em></h2>
+<p class="bodytext" data-en="Glass draws a line of light across an eyelid. A machine can trace its path. Only a viewer can turn it back into a glance. That small act of recognition is where our work begins.">玻璃把眼睑上的光拉成一条细线。机器可以算出它的轨迹，而你会从这条线里认出一个眼神。我们想留住的，正是这一瞬间。</p>
+</div>
+</section>
+
+<section id="exhibition" aria-labelledby="ex-title">
+<div class="ex-info reveal">
+<div class="micro" data-en="On view · Concept exhibition">当前展览 · 线上概念展</div>
+<h2 id="ex-title">The Shape<br>of <em>Silence</em></h2>
+<div class="zh sub">寂静的形状</div>
+<p class="bodytext" data-en="A stone circle, a corridor of glass, a face in fragments. Walk through three rooms and watch how empty space gives each work its shape.">一枚石环，一条玻璃回廊，一张断裂的面孔。沿着三间展室走下去，看看那些空出来的地方，如何决定一件作品的形状。</p>
+<button class="cta" id="visit" data-en="Enter exhibition">进入展览</button>
+</div>
+<div class="rooms">
+<button class="room" data-room="0"><img src="images/silence.webp" alt="" loading="lazy"><span data-en="The Opening">空心</span></button>
+<button class="room" data-room="1"><img src="images/glass.webp" alt="" loading="lazy"><span data-en="The Threshold">门槛</span></button>
+<button class="room" data-room="2"><img src="images/stone.webp" alt="" loading="lazy"><span data-en="The Interval">间隙</span></button>
+</div>
+</section>
+</main>
+<footer id="about">
+<div class="about-grid reveal">
+<div>
+<div class="micro" data-en="About NOEMA">关于 NOEMA</div>
+<h2>Art beyond <em>form.</em></h2>
+<p class="bodytext" data-en="NOEMA explores digital consciousness through sculpture, moving light and experimental portraits. This edition presents fifteen AI-generated studies and a real-time sculpture.">NOEMA 以数字雕塑、光影装置与实验人像探索数字意识。本期展出十五件 AI 生成的示例作品与一件实时渲染的交互雕塑。</p>
+</div>
+<div id="contact">
+<div class="micro" data-en="Contact">联系</div>
+<p class="bodytext" data-en="Email and social profiles pending.">合作邮箱与社交账号待填写。</p>
+<button class="line-link" id="share" data-en="Copy gallery link">复制展馆链接</button>
+<span id="share-status" role="status"></span>
+</div>
+</div>
+<a class="word" href="#home" aria-label="返回顶部">
+<span class="signature" aria-hidden="true">NOEMA</span>
+<span class="constellation" aria-hidden="true"></span>
+</a>
+<div class="foot"><span>© 2026 NOEMA</span><nav></nav><a href="#home" data-en="Back to top">返回顶部</a></div>
+</footer>
+<dialog id="viewer" aria-labelledby="art-title">
+<button class="close round" aria-label="关闭" autofocus></button>
+<div id="art"></div>
+<div class="pager"><button class="round prev" aria-label="上一幅"></button><span id="index"></span><button class="round next" aria-label="下一幅"></button></div>
+</dialog>
+<dialog id="info" aria-labelledby="info-title">
+<button class="close round" aria-label="关闭" autofocus></button>
+<h2 id="info-title" data-en="Gallery link">展馆链接</h2><input id="link-url" aria-labelledby="info-title" readonly>
+</dialog>
+</body></html>

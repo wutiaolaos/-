@@ -1,0 +1,3 @@
+three 0.180.0 — MIT (see three.LICENSE.txt)
+cannon-es 0.20.0 — MIT (see cannon-es.LICENSE.txt)
+GSAP and ScrollTrigger 3.13.0 — GSAP Standard License, license notice included in minified distributions. https://gsap.com/standard-license

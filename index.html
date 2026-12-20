@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NOEMA — Art Beyond Form</title>
+<meta name="description" content="NOEMA 数字艺术馆，探索数字意识、抽象艺术与未来美学。Digital sculpture, spatial art and experimental photography.">
+<meta name="theme-color" content="#080A0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath fill='%23121315' d='M0 0h60v60H0z'/%3E%3Ctext x='9' y='48' fill='ivory' font-family='serif' font-size='53'%3EN%3C/text%3E%3C/svg%3E">
+<noscript><meta http-equiv="refresh" content="0;url=lite/"></noscript>
+<script src="compatibility.js"></script>
+<link rel="preload" as="font" href="fonts/sans.woff" crossorigin>
+<link rel="preload" as="font" href="fonts/italic.woff" crossorigin>
+<link rel="preload" as="image" href="images/form.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="edition.css">
+<link rel="stylesheet" href="kinetic/kinetic.css">
+<script defer src="gallery.js"></script>
+<script defer src="matter.js"></script>
+<script defer src="orbit.js"></script>
+<script defer src="exhibit.js"></script>
+<script defer src="nave.js"></script>
+<script defer src="edition.js"></script>
+<script defer src="kinetic/loader.js"></script>
+</head>
+<body>
+<noscript><a href="lite/">打开轻量版展馆 / Open gallery</a></noscript>
+<a class="skip" href="#collection" data-en="Skip to works">跳到作品</a>
+<header>
+<a href="#home" class="brand" aria-label="NOEMA"><svg aria-hidden="true" viewBox="0 0 56 56" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.3"><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(0 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(22 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(44 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(66 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(88 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(110 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(132 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(154 28 28)"/><ellipse cx="28" cy="28" rx="11" ry="25" transform="rotate(176 28 28)"/></svg>NOEMA</a>
+<nav id="primary">
+<a href="#collection" data-en="Works">作品</a>
+<a href="#biomechanical" data-en="Biomechanical">仿生</a>
+<a href="#kinetic" data-en="Kinetic">动态</a>
+<a href="#void" data-en="The Void">虚空</a>
+<a href="#exhibition" data-en="Exhibition">展览</a>
+<a href="#about" data-en="About">关于</a>
+<a href="#contact" data-en="Contact">联系</a>
+</nav>
+<div class="tools">
+<button id="sound" aria-pressed="false" aria-label="环境音">
+<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="soundText">SOUND OFF</span>
+</button>
+<button id="language" aria-label="Switch to English"><span>中</span><b>/</b><span>EN</span></button>
+<button id="menu" aria-label="菜单" aria-expanded="false" aria-controls="primary"><i></i><i></i></button>
+</div>
+</header>
+<main>
+<div id="home" class="journey">
+<div id="collection"></div>
+<div id="manifesto"></div>
+<section class="hero" aria-label="NOEMA">
+<div class="haze" aria-hidden="true"></div>
+<div id="cast" class="sculpture" aria-hidden="true"><canvas></canvas></div>
+<div id="air" aria-hidden="true"></div>
+<div class="orbit-letter" aria-hidden="true"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ringpath" d="M100 100 m-83 0 a83 83 0 1 1 166 0 a83 83 0 1 1 -166 0"/></defs><text><textPath href="#ringpath" textLength="520">N O E M A　 •　 A R T　 B E Y O N D　 F O R M　 •　</textPath></text></svg></div>
+<h1 aria-label="ART BEYOND FORM"><span>ART <br>BEYOND</span><span><em>FORM</em></span></h1>
+<div class="intro">
+<p data-en="A virtual gallery of digital art.">数字艺术与未来美学展馆</p>
+<a class="cta" href="#collection" aria-label="探索作品 · Explore the collection">
+<svg viewBox="0 0 18 18" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M0 0h7.6v7.6H0zm10.4 0H18v7.6h-7.6zM0 10.4h7.6V18H0zm10.4 0H18V18h-7.6z"/></svg>
+<span data-en="Explore the collection">探索作品</span></a>
+</div>
+<div class="base">
+<a class="scroll micro" href="#collection"><span></span>Scroll to explore</a>
+<div class="controls">
+<button id="motion" class="round" aria-label="暂停动画"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" stroke-width="3.4" d="M8.5 5v14m7-14v14"/><path class="play" fill="currentColor" d="M7 5v14l11-7z"/></svg></button>
+<button id="expand" class="round" aria-label="沉浸模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="in" d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><path class="out" d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg></button>
+</div>
+</div>
+<div class="wall" inert>
+<div class="index-title"><h2>Art <em>Index</em></h2><span class="micro" data-en="15 AI studies · Sample collection">15 件 AI 概念作品 · 示例展藏</span></div>
+<div id="index-grid"></div>
+<div class="index-tail"><a href="#home" data-en="Back to orbit">返回环形展厅</a><a href="#selection" data-en="Selected works">精选作品</a></div>
+</div>
+<section id="idea" aria-labelledby="idea-name" inert>
+<div class="micro" id="idea-name" data-en="Manifesto">艺术宣言</div>
+<blockquote>Between light<br>and matter,<br><em>we imagine.</em></blockquote>
+<p class="bodytext" data-en="NOEMA is a virtual gallery. A metal surface holds a reflection. A face dissolves in glass. What stays with you when the light moves on?">这里是 NOEMA，一座虚拟艺术馆。<br>当光从金属表面和玻璃背后的面孔上移开，你还记得什么？</p>
+</section>
+</section>
+</div>
+
+<section id="selection" aria-labelledby="select-heading" aria-roledescription="carousel">
+<div class="section-title editorial reveal">
+<div><div class="micro eyebrow" data-en="From the collection">馆藏精选</div><h2 id="select-heading">Selected <em>Works.</em></h2></div>
+<div class="editorial-side"><p class="bodytext" data-en="Four encounters with light, matter and the human form.">四次关于光、物质与人体形态的相遇。</p><span data-en="Drag to explore · Tap for details">拖动探索 · 点击鉴赏</span></div>
+</div>
+<div class="showcase">
+<div id="works"></div>
+<div class="switcher">
+<button class="round prev" aria-label="上一幅" aria-controls="works"></button>
+<button class="caption" aria-live="polite" aria-atomic="true">
+<strong></strong><span class="metadata"></span><span class="bodytext"></span>
+</button>
+<button class="round next" aria-label="下一幅" aria-controls="works"></button>
+</div>
+</div>
+</section>
+
+<section id="biomechanical" class="chapter" aria-labelledby="bio-heading">
+<div class="bio-head editorial reveal"><div><div class="micro eyebrow" data-en="New exhibition · AI concept art">主题展 · AI 概念艺术</div><h2 id="bio-heading">Biomechanical<br><em>Intelligence.</em></h2></div><p class="bodytext" data-en="Life imagined in titanium. Shells, joints and nerves are reinterpreted through the vocabulary of organic sculpture.">以钛合金想象生命。甲壳、关节和神经，在有机雕塑的语言中获得新的形态。</p></div>
+<div id="bio-prints" class="bio-prints"></div>
+<section class="specimen" aria-labelledby="spec-title">
+<div class="spec-stage" id="spec-stage">
+<div class="spec-raster"></div><div id="spec-model" class="sculpture"><canvas></canvas></div>
+<div class="spec-orbit" aria-hidden="true"></div>
+<div class="spec-instruction" data-en="Drag to rotate · Use zoom slider">拖动旋转 · 滑块缩放</div>
+<button class="round" id="spec-reset" aria-label="重置视角" title="Reset view">⟲</button>
+</div>
+<div class="spec-copy">
+<p class="micro eyebrow" data-en="Real-time procedural sculpture">实时程序化数字雕塑</p>
+<h3 id="spec-title">Exoskeleton.</h3>
+<p class="bodytext" data-en="Inspect the interlocking curves of this three-dimensional shell. Change its finish or move the light to examine the surface.">观察这件三维外骨骼的曲面结构，切换材质、移动光位，近距离欣赏表面的细节。</p>
+<div id="spec-controls">
+<div class="mat-label" data-en="Material">材质</div><div class="mat-buttons" role="group" aria-label="Material"><button data-mat="0" aria-pressed="true" data-en="Titanium">钛银</button><button data-mat="1" aria-pressed="false" data-en="Obsidian">曜石</button><button data-mat="2" aria-pressed="false" data-en="Ceramic">陶瓷</button></div>
+<label for="spec-light" data-en="Light position">光位</label><input type="range" min="-1.8" max="1.8" step=".01" value="0" id="spec-light">
+<label for="spec-zoom" data-en="Zoom">缩放</label><input type="range" min=".65" max="1.9" step=".01" value="1" id="spec-zoom">
+<button id="spec-auto" class="line-link" aria-pressed="true" data-en="Pause rotation">暂停旋转</button>
+</div>
+<p class="bodytext" id="spec-fallback" hidden data-en="Interactive 3D is unavailable on this device. An artwork preview is shown.">当前设备无法运行三维渲染，已显示静态作品。</p>
+</div>
+</section>
+</section>
+
+<section id="kinetic" aria-labelledby="kinetic-title">
+  <div class="kinetic-stage" id="kinetic-stage">
+    <div class="kinetic-ambient" aria-hidden="true"></div>
+    <div class="kinetic-stage-art" id="kinetic-art">
+      <img class="kinetic-poster" src="kinetic/poster.webp" loading="lazy" alt="由陶瓷、钛合金与深青色构件组成的悬浮仿生艺术雕塑">
+      <canvas id="kinetic-canvas" aria-label="实时三维动态物质装置 · Interactive 3D sculpture" tabindex="0"></canvas>
+      <div class="kinetic-orbit" aria-hidden="true">
+        <svg viewBox="0 0 600 600"><defs><path id="kinetic-ringpath" d="M300 300 m-280 0 a280 280 0 1 1 560 0 a280 280 0 1 1 -560 0"/></defs><circle cx="300" cy="300" r="280" fill="none" stroke="#9bbfc0" stroke-opacity=".15" stroke-width="1" stroke-dasharray="2 9"/><text><textPath href="#kinetic-ringpath" textLength="1759">N O E M A　 •　 M A T T E R　 I N　 M O T I O N　 •　 F O R M　 E M E R G E S　 F R O M　 F O R C E　 •　</textPath></text></svg>
+      </div>
+    </div>
+    <div class="kinetic-vignette" aria-hidden="true"></div>
+    <div class="kinetic-heading">
+      <div class="micro eyebrow" data-en="Interactive sculpture">实时物理艺术装置</div>
+      <h2 id="kinetic-title">KINETIC<br><em>Matter.</em></h2>
+    </div>
+    <div class="kinetic-caption">
+      <div class="kinetic-phase" aria-live="polite"><span id="kinetic-phase-name">Suspension</span><p id="kinetic-phase-copy" class="bodytext">构件悬浮，形态等待你的触碰。</p></div>
+      <p id="kinetic-guide" data-en="Hover to repel · Click to impulse · Drag to move">移动排斥 · 点击冲击 · 拖拽构件</p>
+      <p id="kinetic-static" hidden data-en="Static artwork preview · 3D unavailable or motion reduced">静态艺术预览 · 三维不可用或已减少动态效果</p>
+    </div>
+    <div class="kinetic-control">
+      <div class="kinetic-meter"><span id="kinetic-progress"></span></div>
+      <nav class="kinetic-chapters" aria-label="动态物质的四个阶段"><button type="button" data-phase="0" aria-current="step"><span>Suspension</span><small data-en="Float">悬浮</small></button><button type="button" data-phase="1"><span>Convergence</span><small data-en="Form">聚合</small></button><button type="button" data-phase="2"><span>Dispersion</span><small data-en="Disperse">解构</small></button><button type="button" data-phase="3"><span>Reformation</span><small data-en="Reform">重组</small></button></nav>
+      <div class="kinetic-actions"><button type="button" class="round" id="kinetic-reset" title="Reset sculpture" aria-label="重置雕塑">⟲</button><button type="button" class="kinetic-mode" id="kinetic-mode" aria-pressed="false" data-en="Touch mode">触摸模式</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="void" aria-label="The Digital Void">
+<div class="chamber">
+<div class="sculpture" id="mirror" aria-hidden="true"><canvas></canvas></div>
+<div class="void-ring" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="voidpath" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0"/></defs><text><textPath href="#voidpath" textLength="502">M A T T E R　 •　 D I S S O L V E　 •　 R E F O R M　 •　</textPath></text></svg></div>
+<div class="void-copy reveal">
+<p class="micro" data-en="Interactive sculpture">交互雕塑</p>
+<h2>The Digital<br><em>Void</em></h2>
+<p class="bodytext" data-en="Move through the folds. A sliver of light turns into a horizon.">穿过银色曲面，一丝反光逐渐展开成地平线。</p>
+<div class="void-controls"><button class="line-link" id="freeze" aria-pressed="false">静止雕塑</button><button class="line-link" id="dissolve" aria-pressed="false" data-en="Disperse sculpture">解构雕塑</button></div>
+</div>
+</div>
+</section>
+
+<section id="philosophy" class="thought">
+<button id="look" aria-label="观看残像"><img src="images/echo.webp" alt="Afterimage" loading="lazy"><span data-en="View Afterimage">观看《残像》</span></button>
+<div class="reveal">
+<p class="micro" data-en="Philosophy">艺术理念</p>
+<h2>After the<br><em>image.</em></h2>
+<p class="bodytext" data-en="Glass draws a line of light across an eyelid. A machine can trace its path. Only a viewer can turn it back into a glance. That small act of recognition is where our work begins.">玻璃把眼睑上的光拉成一条细线。机器可以算出它的轨迹，而你会从这条线里认出一个眼神。我们想留住的，正是这一瞬间。</p>
+</div>
+</section>
+
+<section id="exhibition" aria-labelledby="ex-title">
+<div class="ex-intro editorial"><div class="ex-info"><div class="micro eyebrow" data-en="Virtual exhibition">虚拟展馆</div><h2 id="ex-title">The Shape<br>of <em>Silence.</em></h2><div class="zh sub">寂静的形状</div></div><div><p class="bodytext" data-en="Travel through three chambers. Architecture folds around the art, and reflections extend the space beyond the frame.">穿行三间有机展室。曲面建筑围绕作品展开，倒影将空间延伸至画框之外。</p><a class="cta" href="#nave" data-en="Enter the gallery">进入展厅</a></div></div>
+<div id="nave" tabindex="-1"><div class="nave-sticky">
+<div class="nave-scene"><canvas id="vault" aria-hidden="true"></canvas><div id="nave-planes"></div></div>
+<div class="nave-top"><span class="micro">VIRTUAL EXHIBITION</span><span data-en="Scroll or select a chamber">滚动或选择展室</span></div>
+<div class="nave-bottom"><div class="nave-caption"><button id="nave-detail"><strong></strong><span></span></button></div><div id="nave-nav"></div><div class="nave-instructions" data-en="Drag to look · Click artwork to view">拖动环顾 · 点击作品鉴赏</div></div>
+</div></div>
+<div class="archive-summary">
+<div class="ex-info reveal">
+<div class="micro eyebrow" data-en="Exhibition index">展览索引</div>
+<h3>Three <em>Chambers.</em></h3>
+<p class="bodytext" data-en="A stone circle, a corridor of glass, a face in fragments. Walk through three rooms and watch how empty space gives each work its shape.">一枚石环，一条玻璃回廊，一张断裂的面孔。沿着三间展室走下去，看看那些空出来的地方，如何决定一件作品的形状。</p>
+<button class="cta" id="visit" data-en="Enter exhibition">进入展览</button>
+</div>
+<div class="rooms">
+<button class="room" data-room="0"><img src="images/silence.webp" alt="" loading="lazy"><span data-en="The Opening">空心</span></button>
+<button class="room" data-room="1"><img src="images/glass.webp" alt="" loading="lazy"><span data-en="The Threshold">门槛</span></button>
+<button class="room" data-room="2"><img src="images/stone.webp" alt="" loading="lazy"><span data-en="The Interval">间隙</span></button>
+</div></div>
+</section>
+</main>
+<footer id="about">
+<div class="about-grid reveal">
+<div>
+<div class="micro" data-en="About NOEMA">关于 NOEMA</div>
+<h2>Art beyond <em>form.</em></h2>
+<p class="bodytext" data-en="NOEMA explores digital consciousness through sculpture, moving light and experimental portraits. The gallery presents AI-generated concept artworks and real-time procedural sculptures.">NOEMA 以数字雕塑、光影装置与实验人像探索数字意识，展出 AI 概念作品及实时程序化雕塑。</p>
+</div>
+<div id="contact">
+<div class="micro" data-en="Contact">联系</div>
+<p class="bodytext" data-en="Email and social profiles pending.">合作邮箱与社交账号待填写。</p>
+<button class="line-link" id="share" data-en="Copy gallery link">复制展馆链接</button>
+<a class="line-link lite" href="lite/" data-en="Lightweight gallery">轻量版展馆</a>
+<span id="share-status" role="status"></span>
+<div class="about-image"><img src="images/metal.webp" alt="Liquid Orbit" loading="lazy"></div>
+</div>
+</div>
+<a class="word" href="#home" aria-label="返回顶部">
+<span class="signature" aria-hidden="true">NOEMA</span>
+<span class="constellation" aria-hidden="true"></span>
+</a>
+<div class="foot"><span>© 2026 NOEMA</span><nav></nav><a href="#home" data-en="Back to top">返回顶部</a></div>
+</footer>
+<dialog id="viewer" aria-labelledby="art-title">
+<button class="close round" aria-label="关闭" autofocus></button>
+<div id="art"></div>
+<div class="pager"><button class="round prev" aria-label="上一幅"></button><span id="index"></span><button class="round next" aria-label="下一幅"></button></div>
+</dialog>
+<dialog id="info" aria-labelledby="info-title">
+<button class="close round" aria-label="关闭" autofocus></button>
+<h2 id="info-title" data-en="Gallery link">展馆链接</h2><input id="link-url" aria-labelledby="info-title" readonly>
+</dialog>
+</body></html>
